@@ -1,6 +1,6 @@
 # Troubleshooting
 
-Tick **Show CAT frames** in CAT2RIG first – the log then shows everything sent to (`TX`) and received from (`RX`) the radio.
+Tick **Show CAT frames** in CAT2RIG first – the log then shows everything sent to (`TX`) and received from (`RX`) the radio. With the **Hamlib** driver the details go to `~/Library/Logs/CAT2RIG/hamlib.log`.
 
 | Symptom | What to check |
 |---|---|
@@ -13,9 +13,13 @@ Tick **Show CAT frames** in CAT2RIG first – the log then shows everything sent
 | WSJT-X keeps changing the mode | radio has no DATA mode – set **Mode: USB** in WSJT-X |
 | Slow reaction | look for “Slow radio response” in the log |
 | PTT lamp lights but the radio doesn't transmit | RTS ↔ DTR, wrong PTT port, or use CAT PTT |
+| Radio not on the model list | set **Driver: Hamlib** and pick it from the Hamlib menu ([Hamlib driver](Hamlib-Driver)) |
+| Built-in driver misbehaves | try the same radio with **Driver: Hamlib** and report the difference |
+| *Hamlib not available* | the app was built without Hamlib – download the release DMG or run `bash scripts/build_hamlib.sh` |
+| S / PO meter shows “—” | the radio (or driver) doesn't report the value – e.g. IC-706MKIIG has no power meter, Kenwood/Elecraft meters only via Hamlib |
 
 ## Log codes
 `RPRT 0` OK · `-1` invalid argument · `-5` radio not responding · `-9` rejected by the radio · `-11` command not supported
 
 ## Reporting a problem
-[Open an issue](https://github.com/<your-user>/CAT2RIG/issues/new/choose) with: CAT2RIG version (bottom of the window), macOS version, radio model, interface, baud rate, PTT settings in CAT2RIG and the client, and the log with *Show CAT frames* ticked.
+[Open an issue](https://github.com/SP5XTF/CAT2RIG/issues/new/choose) with: CAT2RIG version (bottom of the window), macOS version, radio model, interface, baud rate, PTT settings in CAT2RIG and the client, and the log with *Show CAT frames* ticked (with the Hamlib driver also `~/Library/Logs/CAT2RIG/hamlib.log`).

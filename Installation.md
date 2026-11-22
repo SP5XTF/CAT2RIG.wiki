@@ -3,12 +3,14 @@
 **Requirements:** macOS 13 Ventura or newer (Apple Silicon or Intel) and a CAT/USB cable or interface for your radio.
 
 ## From a release (recommended)
-1. Download `CAT2RIG-X.Y.dmg` from [Releases](https://github.com/<your-user>/CAT2RIG/releases).
+1. Download `CAT2RIG-X.Y.dmg` from [Releases](https://github.com/SP5XTF/CAT2RIG/releases).
 2. Open it and drag **CAT2RIG** to **Applications**.
 3. First launch: the app is not notarized by Apple, so right-click it → **Open** → **Open**. Alternatively:
    ```bash
    xattr -dr com.apple.quarantine /Applications/CAT2RIG.app
    ```
+
+The app is universal (Apple Silicon and Intel) and already contains the **Hamlib** library – nothing else to install.
 
 ## USB drivers
 Most radios appear as `/dev/cu.usbserial-…` without extra drivers. Some interfaces (e.g. the Silicon Labs CP210x chip in many Yaesu and Icom radios) may need the vendor's VCP driver on older macOS versions. If no new port appears after connecting the radio, install the driver for your cable's chip and click **Refresh** in CAT2RIG.

@@ -6,6 +6,7 @@ Najpierw zaznacz w CAT2RIG **Pokaż ramki CAT** – log pokaże wtedy wszystko, 
 |---|---|
 | „Radio nie odpowiada”, w logu tylko `TX` | prędkość, adres CI-V, ustawienia CAT w menu radia; Yaesu: RTS/CTS i CAT RTS |
 | Brak jakiegokolwiek `RX` | zły port (spróbuj drugiego portu interfejsu), kabel, sterownik USB |
+| Po restarcie port ma inną nazwę | CAT2RIG (od 1.7.1) rozpoznaje interfejs po numerze seryjnym USB; po aktualizacji uruchom raz ręcznie z właściwym portem |
 | Port zajęty | flrig, rigctld albo WSJT-X z ustawionym portem – zamknij |
 | WSJT-X: *Connection refused* | CAT2RIG nie działa albo inny port TCP |
 | WSJT-X: *cannot open PTT device* | w WSJT-X **PTT Method: CAT** |
